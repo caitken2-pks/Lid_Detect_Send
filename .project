@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
-	<name>adc_window_monitor_launchpad_tirtos</name>
+	<name>tirtos_builds_CC1310_LAUNCHXL_release_ccs</name>
 	<comment></comment>
 	<projects>
 	</projects>
@@ -18,61 +18,4 @@
 		<nature>org.eclipse.cdt.managedbuilder.core.managedBuildNature</nature>
 		<nature>org.eclipse.cdt.core.ccnature</nature>
 	</natures>
-	<linkedResources>
-		<link>
-			<name>main_tirtos.c</name>
-			<type>1</type>
-			<location>C:/ti/scs_academy/adc_window_monitor_launchpad/source/main_tirtos.c</location>
-		</link>
-		<link>
-			<name>scif.c</name>
-			<type>1</type>
-			<location>C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif.c</location>
-		</link>
-		<link>
-			<name>scif.h</name>
-			<type>1</type>
-			<location>C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif.h</location>
-		</link>
-		<link>
-			<name>scif_framework.c</name>
-			<type>1</type>
-			<location>C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_framework.c</location>
-		</link>
-		<link>
-			<name>scif_framework.h</name>
-			<type>1</type>
-			<location>C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_framework.h</location>
-		</link>
-		<link>
-			<name>scif_osal_tirtos.h</name>
-			<type>1</type>
-			<location>C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_osal_tirtos.h</location>
-		</link>
-		<link>
-			<name>sdk_files__do_not_edit/Board.h</name>
-			<type>1</type>
-			<locationURI>COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR/source/ti/boards/CC1310_LAUNCHXL/Board.h</locationURI>
-		</link>
-		<link>
-			<name>sdk_files__do_not_edit/CC1310_LAUNCHXL.c</name>
-			<type>1</type>
-			<locationURI>COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR/source/ti/boards/CC1310_LAUNCHXL/CC1310_LAUNCHXL.c</locationURI>
-		</link>
-		<link>
-			<name>sdk_files__do_not_edit/CC1310_LAUNCHXL_fxns.c</name>
-			<type>1</type>
-			<locationURI>COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR/source/ti/boards/CC1310_LAUNCHXL/CC1310_LAUNCHXL_fxns.c</locationURI>
-		</link>
-		<link>
-			<name>sdk_files__do_not_edit/cc13x0f128.cmd</name>
-			<type>1</type>
-			<locationURI>COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR/source/ti/devices/cc13x0/linker_files/cc13x0f128.cmd</locationURI>
-		</link>
-		<link>
-			<name>sdk_files__do_not_edit/ccfg.c</name>
-			<type>1</type>
-			<locationURI>COM_TI_SIMPLELINK_CC13X0_SDK_INSTALL_DIR/source/ti/devices/cc13x0/startup_files/ccfg.c</locationURI>
-		</link>
-	</linkedResources>
 </projectDescription>

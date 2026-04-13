@@ -4,12 +4,12 @@
 	<ccsVariant value="50:Theia-based"/>
 	<ccsVersion value="70.4.0"/>
 	<deviceFamily value="TMS470"/>
-	<connection value="common/targetdb/connections/TIXDS110_Connection.xml"/>
 	<executableActions value=""/>
 	<createSlaveProjects value=""/>
-	<templateProperties value="id=adc_window_monitor_launchpad_tirtos.projectspec.adc_window_monitor_launchpad_tirtos,type=rtsc,products=com.ti.SIMPLELINK_CC13X0_SDK:4.20.2.7,xdcToolsVersion=3.51.03.28,target=ti.targets.arm.elf.M3,platform=ti.platforms.simplelink:CC1310F128,buildProfile=release,isHybrid=true,configuroOptions=--compileOptions &quot;${COMPILER_FLAGS} &quot; "/>
-	<activeTargetConfiguration value="targetConfigs/CC1310F128.ccxml"/>
-	<isTargetConfigurationManual value="false"/>
-	<origin value="C:/ti/scs_academy/adc_window_monitor_launchpad/adc_window_monitor_launchpad_tirtos"/>
+	<ignoreDefaultDeviceSettings value="true"/>
+	<ignoreDefaultCCSSettings value="true"/>
+	<templateProperties value="id=tirtos_builds_CC1310_LAUNCHXL_release_ccs.projectspec.tirtos_builds_CC1310_LAUNCHXL_release_ccs,products=com.ti.SIMPLELINK_CC13X0_SDK,xdcToolsVersion=3.51.999,target=ti.targets.arm.elf.M3,platform=ti.platforms.simplelink:CC1310F128,buildProfile=release,configuroOptions= --compileOptions &quot; -DDeviceFamily_CC13X0 &quot;"/>
+	<connection value="common/targetdb/connections/TIXDS110_Connection.xml"/>
+	<origin value="C:\ti\simplelink_cc13x0_sdk_4_20_02_07\kernel\tirtos\builds\CC1310_LAUNCHXL\release\ccs\tirtos_builds_CC1310_LAUNCHXL_release_ccs.projectspec"/>
 	<filesToOpen value=""/>
 </projectOptions>
