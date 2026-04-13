@@ -5,18 +5,11 @@
 SHELL = cmd.exe
 
 # Each subdirectory must supply rules for building sources it contributes
-build-1528256765:
-	@$(MAKE) --no-print-directory -Onone -f subdir_rules.mk build-1528256765-inproc
-
-build-1528256765-inproc: ../release.cfg
+smartrf_settings/%.obj: ../smartrf_settings/%.c $(GEN_OPTS) | $(GEN_FILES) $(GEN_MISC_FILES)
 	@echo 'Building file: "$<"'
-	@echo 'Invoking: XDCtools'
-	"C:/ti/xdctools_3_51_03_28_core/xs" --xdcpath="C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source;C:/ti/simplelink_cc13x0_sdk_4_20_02_07/kernel/tirtos/packages;" xdc.tools.configuro -o configPkg -t ti.targets.arm.elf.M3 -p ti.platforms.simplelink:CC1310F128 -r release -c "C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS" --compileOptions "-DDeviceFamily_CC13X0" "$<"
+	@echo 'Invoking: Arm Compiler'
+	"C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M3 --code_state=16 --float_support=vfplib -me --include_path="C:/Users/Charlotte Aitken/Documents/YIII/Individual Proj/Software/Current versions/Sensor Node V3/rfPacketTx_CC1310_LAUNCHXL_tirtos_ccs" --include_path="C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/posix/ccs" --include_path="C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include" --define=DeviceFamily_CC13X0 --define=CCFG_FORCE_VDDR_HH=0 --define=SUPPORT_PHY_CUSTOM --define=SUPPORT_PHY_50KBPS2GFSK --define=SUPPORT_PHY_625BPSLRM --define=SUPPORT_PHY_5KBPSSLLR -g --diag_warning=225 --diag_warning=255 --diag_wrap=off --display_error_number --gen_func_subsections=on --preproc_with_compile --preproc_dependency="smartrf_settings/$(basename $(<F)).d_raw" --obj_directory="smartrf_settings" $(GEN_OPTS__FLAG) "$<"
 	@echo 'Finished building: "$<"'
 	@echo ' '
-
-configPkg/linker.cmd: build-1528256765 ../release.cfg
-configPkg/compiler.opt: build-1528256765
-configPkg: build-1528256765
 
 

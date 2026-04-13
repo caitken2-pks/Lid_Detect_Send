@@ -5,27 +5,22 @@
 SHELL = cmd.exe
 
 # Add inputs and outputs from these tool invocations to the build variables 
-CFG_SRCS += \
-../release.cfg 
+C_SRCS += \
+../smartrf_settings/smartrf_settings.c 
 
-GEN_CMDS += \
-./configPkg/linker.cmd 
+C_DEPS += \
+./smartrf_settings/smartrf_settings.d 
 
-GEN_FILES += \
-./configPkg/linker.cmd \
-./configPkg/compiler.opt 
+OBJS += \
+./smartrf_settings/smartrf_settings.obj 
 
-GEN_MISC_DIRS += \
-./configPkg 
+OBJS__QUOTED += \
+"smartrf_settings\smartrf_settings.obj" 
 
-GEN_OPTS += \
-./configPkg/compiler.opt 
+C_DEPS__QUOTED += \
+"smartrf_settings\smartrf_settings.d" 
 
-GEN_MISC_DIRS__QUOTED += \
-"configPkg" 
-
-GEN_FILES__QUOTED += \
-"configPkg\linker.cmd" \
-"configPkg\compiler.opt" 
+C_SRCS__QUOTED += \
+"../smartrf_settings/smartrf_settings.c" 
 
 
