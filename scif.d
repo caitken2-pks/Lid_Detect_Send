@@ -1,7 +1,7 @@
 # FIXED
 
-scif.obj: ../scif.c
-scif.obj: ../scif.h
+scif.obj: C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif.c
+scif.obj: C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif.h
 scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/stdint.h
 scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/_ti_config.h
 scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/linkage.h
@@ -13,8 +13,8 @@ scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/mac
 scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/machine/_stdint.h
 scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/sys/_stdint.h
 scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/stdbool.h
-scif.obj: ../scif_framework.h
-scif.obj: ../scif_osal_tirtos.h
+scif.obj: C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_framework.h
+scif.obj: C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_osal_tirtos.h
 scif.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_types.h
 scif.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_chip_def.h
 scif.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_memmap.h
@@ -33,9 +33,9 @@ scif.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw
 scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/string.h
 scif.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/xlocale/_string.h
 
-../scif.c:
+C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif.c:
 
-../scif.h:
+C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif.h:
 
 C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/stdint.h:
 
@@ -59,9 +59,9 @@ C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/sys/_stdint.h
 
 C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/stdbool.h:
 
-../scif_framework.h:
+C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_framework.h:
 
-../scif_osal_tirtos.h:
+C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_osal_tirtos.h:
 
 C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_types.h:
 

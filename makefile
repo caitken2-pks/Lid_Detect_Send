@@ -6,28 +6,22 @@ SHELL = cmd.exe
 
 CG_TOOL_ROOT := C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS
 
-GEN_OPTS__FLAG := --cmd_file="C:/Users/Charlotte Aitken/Documents/YIII/Individual Proj/Software/Current versions/Sensor Node V3/tirtos_builds_CC1310_LAUNCHXL_release_ccs/Debug/configPkg/compiler.opt" 
-GEN_CMDS__FLAG := -l"C:/Users/Charlotte Aitken/Documents/YIII/Individual Proj/Software/Current versions/Sensor Node V3/tirtos_builds_CC1310_LAUNCHXL_release_ccs/Debug/configPkg/linker.cmd" 
+GEN_OPTS__FLAG := --cmd_file="configPkg/compiler.opt" 
+GEN_CMDS__FLAG := -l"configPkg/linker.cmd" 
 
 ORDERED_OBJS += \
-"./CC1310_LAUNCHXL.obj" \
-"./CC1310_LAUNCHXL_fxns.obj" \
-"./ccfg.obj" \
 "./main_tirtos.obj" \
-"./rfPacketTx.obj" \
 "./scif.obj" \
 "./scif_framework.obj" \
 "./scif_osal_tirtos.obj" \
-"./smartrf_settings/smartrf_settings.obj" \
-"../CC1310_LAUNCHXL_TIRTOS.cmd" \
--l"ti/display/lib/display.aem3" \
--l"ti/grlib/lib/ccs/m3/grlib.a" \
--l"third_party/spiffs/lib/ccs/m3/spiffs_cc26xx.a" \
--l"ti/drivers/rf/lib/rf_multiMode_cc13x0.aem3" \
--l"ti/drivers/lib/drivers_cc13x0.aem3" \
--l"ti/dpl/lib/dpl_cc13x0.aem3" \
+"./sdk_files__do_not_edit/CC1310_LAUNCHXL.obj" \
+"./sdk_files__do_not_edit/CC1310_LAUNCHXL_fxns.obj" \
+"./sdk_files__do_not_edit/ccfg.obj" \
+"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/linker_files/cc13x0f128.cmd" \
 $(GEN_CMDS__FLAG) \
--l"ti/devices/cc13x0/driverlib/bin/ccs/driverlib.lib" \
+-l"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/driverlib/bin/ccs/driverlib.lib" \
+-l"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/drivers/lib/drivers_cc13x0.aem3" \
+-l"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/kernel/tirtos/packages/ti/dpl/lib/dpl_cc13x0.aem3" \
 -llibc.a \
 
 -include ../makefile.init
@@ -38,9 +32,9 @@ RMDIR := RMDIR /S/Q
 # All of the sources participating in the build are defined here
 -include sources.mk
 -include subdir_vars.mk
--include smartrf_settings/subdir_vars.mk
+-include sdk_files__do_not_edit/subdir_vars.mk
 -include subdir_rules.mk
--include smartrf_settings/subdir_rules.mk
+-include sdk_files__do_not_edit/subdir_rules.mk
 -include objects.mk
 
 ifneq ($(MAKECMDGOALS),clean)
@@ -131,38 +125,35 @@ endif
 
 # Add inputs and outputs from these tool invocations to the build variables 
 EXE_OUTPUTS += \
-rfPacketTx_CC1310_LAUNCHXL_tirtos_ccs.out 
+adc_window_monitor_launchpad_tirtos.out 
 
 EXE_OUTPUTS__QUOTED += \
-"rfPacketTx_CC1310_LAUNCHXL_tirtos_ccs.out" 
+"adc_window_monitor_launchpad_tirtos.out" 
 
 
 # All Target
 all: $(OBJS) $(CMD_SRCS) $(GEN_CMDS)
-	@$(MAKE) --no-print-directory -Onone "rfPacketTx_CC1310_LAUNCHXL_tirtos_ccs.out"
-
-dependents:
-	-cd C:/Users/Charlotte\ Aitken/Documents/YIII/Individual\ Proj/Software/Current\ versions/Sensor\ Node\ V3/tirtos_builds_CC1310_LAUNCHXL_release_ccs/Debug && $(MAKE) clean all
+	@$(MAKE) --no-print-directory -Onone "adc_window_monitor_launchpad_tirtos.out"
 
 # Tool invocations
-rfPacketTx_CC1310_LAUNCHXL_tirtos_ccs.out: $(OBJS) $(CMD_SRCS) $(GEN_CMDS) C:/Users/Charlotte\ Aitken/Documents/YIII/Individual\ Proj/Software/Current\ versions/Sensor\ Node\ V3/tirtos_builds_CC1310_LAUNCHXL_release_ccs/Debug/tirtos_builds_CC1310_LAUNCHXL_release_ccs.lib
+adc_window_monitor_launchpad_tirtos.out: $(OBJS) $(CMD_SRCS) $(GEN_CMDS)
 	@echo 'Building target: "$@"'
 	@echo 'Invoking: Arm Linker'
-	"C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M3 --code_state=16 --float_support=vfplib -me --define=DeviceFamily_CC13X0 --define=CCFG_FORCE_VDDR_HH=0 --define=SUPPORT_PHY_CUSTOM --define=SUPPORT_PHY_50KBPS2GFSK --define=SUPPORT_PHY_625BPSLRM --define=SUPPORT_PHY_5KBPSSLLR -g --diag_warning=225 --diag_warning=255 --diag_wrap=off --display_error_number --gen_func_subsections=on -z -m"rfPacketTx_CC1310_LAUNCHXL_tirtos_ccs.map" -i"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source" -i"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/kernel/tirtos/packages" -i"C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/lib" --diag_wrap=off --display_error_number --warn_sections --xml_link_info="rfPacketTx_CC1310_LAUNCHXL_tirtos_ccs_linkInfo.xml" --rom_model -o "rfPacketTx_CC1310_LAUNCHXL_tirtos_ccs.out" $(ORDERED_OBJS)
+	"C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M3 --code_state=16 -me --define=DEVICE_FAMILY=cc13x0 --define=DeviceFamily_CC13X0 -g --c99 --gcc --diag_warning=225 --diag_warning=255 --diag_wrap=off --display_error_number --gen_func_subsections=on --abi=eabi -z -m"adc_window_monitor_launchpad_tirtos.map" --heap_size=0 --stack_size=256 -i"C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/lib" -i"C:/Users/Charlotte Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="adc_window_monitor_launchpad_tirtos_linkInfo.xml" --rom_model -o "adc_window_monitor_launchpad_tirtos.out" $(ORDERED_OBJS)
 	@echo 'Finished building target: "$@"'
 	@echo ' '
 
 # Other Targets
 clean:
-	-$(RM) $(EXE_OUTPUTS__QUOTED)
-	-$(RM) "CC1310_LAUNCHXL.obj" "CC1310_LAUNCHXL_fxns.obj" "ccfg.obj" "main_tirtos.obj" "rfPacketTx.obj" "scif.obj" "scif_framework.obj" "scif_osal_tirtos.obj" "smartrf_settings\smartrf_settings.obj" 
-	-$(RM) "CC1310_LAUNCHXL.d" "CC1310_LAUNCHXL_fxns.d" "ccfg.d" "main_tirtos.d" "rfPacketTx.d" "scif.d" "scif_framework.d" "scif_osal_tirtos.d" "smartrf_settings\smartrf_settings.d" 
+	-$(RM) $(GEN_FILES__QUOTED)$(EXE_OUTPUTS__QUOTED)
+	-$(RM) "main_tirtos.obj" "scif.obj" "scif_framework.obj" "scif_osal_tirtos.obj" "sdk_files__do_not_edit\CC1310_LAUNCHXL.obj" "sdk_files__do_not_edit\CC1310_LAUNCHXL_fxns.obj" "sdk_files__do_not_edit\ccfg.obj" 
+	-$(RM) "main_tirtos.d" "scif.d" "scif_framework.d" "scif_osal_tirtos.d" "sdk_files__do_not_edit\CC1310_LAUNCHXL.d" "sdk_files__do_not_edit\CC1310_LAUNCHXL_fxns.d" "sdk_files__do_not_edit\ccfg.d" 
+	-$(RMDIR) $(GEN_MISC_DIRS__QUOTED)
 	-@echo 'Finished clean'
 	-@echo ' '
 
 .PHONY: all clean dependents
 .SECONDARY:
-C:/Users/Charlotte\ Aitken/Documents/YIII/Individual\ Proj/Software/Current\ versions/Sensor\ Node\ V3/tirtos_builds_CC1310_LAUNCHXL_release_ccs/Debug/tirtos_builds_CC1310_LAUNCHXL_release_ccs.lib:
 
 -include ../makefile.targets
 

@@ -4,5 +4,5 @@
 
 USER_OBJS :=
 
-LIBS := -l"ti/display/lib/display.aem3" -l"ti/grlib/lib/ccs/m3/grlib.a" -l"third_party/spiffs/lib/ccs/m3/spiffs_cc26xx.a" -l"ti/drivers/rf/lib/rf_multiMode_cc13x0.aem3" -l"ti/drivers/lib/drivers_cc13x0.aem3" -l"ti/dpl/lib/dpl_cc13x0.aem3" $(GEN_CMDS__FLAG) -l"ti/devices/cc13x0/driverlib/bin/ccs/driverlib.lib" -llibc.a
+LIBS := -l"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/driverlib/bin/ccs/driverlib.lib" -l"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/drivers/lib/drivers_cc13x0.aem3" -l"C:/ti/simplelink_cc13x0_sdk_4_20_02_07/kernel/tirtos/packages/ti/dpl/lib/dpl_cc13x0.aem3" -llibc.a
 

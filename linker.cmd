@@ -9,8 +9,8 @@
  */
 
 
--l"C:\Users\Charlotte Aitken\Documents\YIII\Individual Proj\Software\Current versions\Sensor Node V3\tirtos_builds_CC1310_LAUNCHXL_release_ccs\Debug\configPkg\package\cfg\release_pem3.oem3"
--l"C:\Users\Charlotte Aitken\Documents\YIII\Individual Proj\Software\Current versions\Sensor Node V3\tirtos_builds_CC1310_LAUNCHXL_release_ccs\src\sysbios\rom_sysbios.aem3"
+-l"C:\Users\Charlotte Aitken\Documents\YIII\Individual Proj\Software\Current versions\Sensor Node V3\adc_window_monitor_launchpad_tirtos\Debug\configPkg\package\cfg\rom_pem3.oem3"
+-l"C:\Users\Charlotte Aitken\Documents\YIII\Individual Proj\Software\Current versions\Sensor Node V3\adc_window_monitor_launchpad_tirtos\src\sysbios\rom_sysbios.aem3"
 -l"C:\ti\simplelink_cc13x0_sdk_4_20_02_07\kernel\tirtos\packages\ti\targets\arm\rtsarm\lib\boot.aem3"
 -l"C:\ti\simplelink_cc13x0_sdk_4_20_02_07\kernel\tirtos\packages\ti\targets\arm\rtsarm\lib\auto_init.aem3"
 -l"C:\ti\xdctools_3_51_03_28_core\packages\xdc\rov\runtime\lib\xdc.rov.runtime.aem3"
@@ -25,6 +25,7 @@
 
 --args 0x0
 -heap  0x0
+-stack 0x300
 
 /*
  * Linker command file contributions from all loaded packages:
@@ -678,10 +679,6 @@ SECTIONS
 }
 
 /* Content from ti.sysbios.xdcruntime (null): */
-
-/* Content from ti.sysbios.rts.ti (ti/sysbios/rts/ti/linkcmd.xdt): */
-
-/* Content from ti.posix.tirtos (null): */
 
 /* Content from ti.sysbios.utils (null): */
 

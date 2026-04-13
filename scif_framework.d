@@ -1,7 +1,7 @@
 # FIXED
 
-scif_framework.obj: ../scif_framework.c
-scif_framework.obj: ../scif_framework.h
+scif_framework.obj: C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_framework.c
+scif_framework.obj: C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_framework.h
 scif_framework.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/stdint.h
 scif_framework.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/_ti_config.h
 scif_framework.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/linkage.h
@@ -29,12 +29,12 @@ scif_framework.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc1
 scif_framework.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_ioc.h
 scif_framework.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/string.h
 scif_framework.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/xlocale/_string.h
-scif_framework.obj: ../scif_osal_tirtos.c
+scif_framework.obj: C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_osal_tirtos.c
 scif_framework.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_nvic.h
 scif_framework.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/driverlib/cpu.h
 scif_framework.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_cpu_scs.h
 scif_framework.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/driverlib/rom.h
-scif_framework.obj: ../scif_osal_tirtos.h
+scif_framework.obj: C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_osal_tirtos.h
 scif_framework.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/kernel/tirtos/packages/ti/sysbios/knl/Semaphore.h
 scif_framework.obj: C:/ti/xdctools_3_51_03_28_core/packages/xdc/std.h
 scif_framework.obj: C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/stdarg.h
@@ -211,9 +211,9 @@ scif_framework.obj: C:/ti/xdctools_3_51_03_28_core/packages/xdc/runtime/Error.h
 scif_framework.obj: C:/ti/xdctools_3_51_03_28_core/packages/xdc/runtime/IModule.h
 scif_framework.obj: C:/ti/simplelink_cc13x0_sdk_4_20_02_07/kernel/tirtos/packages/ti/sysbios/family/arm/m3/Hwi__epilogue.h
 
-../scif_framework.c:
+C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_framework.c:
 
-../scif_framework.h:
+C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_framework.h:
 
 C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/stdint.h:
 
@@ -269,7 +269,7 @@ C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/string.h:
 
 C:/Users/Charlotte\ Aitken/Downloads/ti-cgt-arm_20.2.7.LTS/include/xlocale/_string.h:
 
-../scif_osal_tirtos.c:
+C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_osal_tirtos.c:
 
 C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_nvic.h:
 
@@ -279,7 +279,7 @@ C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/inc/hw_cpu_scs.h
 
 C:/ti/simplelink_cc13x0_sdk_4_20_02_07/source/ti/devices/cc13x0/driverlib/rom.h:
 
-../scif_osal_tirtos.h:
+C:/ti/scs_academy/adc_window_monitor_launchpad/source/scif_osal_tirtos.h:
 
 C:/ti/simplelink_cc13x0_sdk_4_20_02_07/kernel/tirtos/packages/ti/sysbios/knl/Semaphore.h:
 
